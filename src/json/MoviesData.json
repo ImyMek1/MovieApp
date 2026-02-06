@@ -1,0 +1,36 @@
+{
+  "comingSoon": [
+    {
+      "id": 1,
+      "title": "Men in Black",
+      "rating": 7.3,
+      "image": "meninblack",
+      "description": "Science fiction action movie"
+    },
+    {
+      "id": 2,
+      "title": "Love at First Sight",
+      "rating": 6.8,
+      "image": "loveatfirstsight",
+      "description": "Romantic drama movie"
+    }
+  ],
+  "trending": [
+    {
+      "id": 3,
+      "title": "The Wrecking Crew",
+      "rating": 6.5,
+      "image": "wreckingcrew",
+      "description": "Action/Comedy movie"
+    },
+    {
+      "id": 4,
+      "title": "Zootopia 2",
+      "rating": 7.5,
+      "image": "zootopia2",
+      "description": "Animated adventure movie"
+    }
+  ]
+}
+
+
